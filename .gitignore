@@ -135,7 +135,6 @@ celerybeat.pid
 *.sage.py
 
 # Environments
-.env
 .envrc
 .venv
 env/
@@ -340,3 +339,4 @@ Desktop.ini
 # Temporary folders
 tmp/
 temp/
+config.bat

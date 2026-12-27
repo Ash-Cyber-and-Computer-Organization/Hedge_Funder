@@ -2,6 +2,8 @@ from flask import Flask, render_template, jsonify
 from data_storage import get_data_storage, init_data_storage
 import os
 
+import utils.transport
+import utils.session
 app = Flask(__name__, template_folder='templates')
 
 # Initialize data storage
